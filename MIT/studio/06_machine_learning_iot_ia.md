@@ -109,6 +109,8 @@ flowchart LR
 - Sistemi di trasporto intelligente (ITS - Intelligent Transportation Systems): sensori di traffico, telecamere, sistemi di pedaggio elettronico.
 - Manutenzione predittiva su asset ferroviari e stradali, tramite l'incrocio di dati IoT con modelli di ML.
 
+> **Integrazione Big Data & Streaming Apache per IoT:** per la pipeline completa dai protocolli di campo (MQTT/CoAP) all'ecosistema Apache (NiFi/MiNiFi, Kafka, Flink vs Spark, Cassandra, Parquet/Iceberg, sicurezza Edge→Cloud e GDPR/NIS2), vedi [`03b_ecosistema_apache_bigdata_iot.md`](03b_ecosistema_apache_bigdata_iot.md).
+
 ## 4. Intelligenza Artificiale nella PA: il quadro normativo AI Act
 
 L'**AI Act** (Regolamento UE sull'Intelligenza Artificiale) adotta un approccio **risk-based**, proporzionale al rischio che un sistema di IA comporta per i diritti fondamentali (vedi anche [`AGID_Sintesi_Preparazione_Concorso.md` §11](../../AGID_Sintesi_Preparazione_Concorso.md)).

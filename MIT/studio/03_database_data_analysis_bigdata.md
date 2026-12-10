@@ -132,6 +132,8 @@ flowchart LR
 * **Apache Spark:** motore di elaborazione distribuita in-memory, molto più veloce di MapReduce puro su carichi iterativi; supporta sia batch che (micro-)streaming.
 * **Apache Kafka:** piattaforma di **messaggistica distribuita** basata su publish/subscribe con **topic** partizionati; usata come "sistema nervoso" per l'ingestione di dati in tempo reale (es. sensori IoT su infrastrutture, log applicativi).
 
+> **Approfondimento completo:** per l'architettura end-to-end dell'ecosistema Apache su Big Data e IoT (NiFi/MiNiFi, partizioni e semantiche di consegna Kafka, Flink vs Spark, Cassandra, Parquet + Iceberg, Lambda vs Kappa, Airflow/Druid e sicurezza), vedi [`03b_ecosistema_apache_bigdata_iot.md`](03b_ecosistema_apache_bigdata_iot.md).
+
 ## 8. Le "V" del Big Data
 * **Volume:** quantità di dati generati (terabyte/petabyte).
 * **Velocity (Velocità):** rapidità con cui i dati vengono generati e devono essere elaborati.
